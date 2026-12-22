@@ -1,0 +1,17 @@
+# PSP Build Artifacts (Makefile outputs)
+*.o
+*.a
+*.elf
+*.prx
+*.map
+EBOOT.PBP
+PARAM.SFO
+
+# Python Artifacts (tools/encore_pak)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Generated Game Assets
+maps/*.pak
+.sfX_cache/
