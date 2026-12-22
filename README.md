@@ -1,2 +1,2 @@
 # MotherEncore-PSP
-A very early WIP port of Mother Encore to Playstation Portable
+"Playstation Portable" port, but haven't tested on the actual hardware
