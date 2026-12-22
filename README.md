@@ -1,2 +1,3 @@
 # MotherEncore-PSP
-"Playstation Portable" port, but haven't tested on the actual hardware
+
+"Playstation Portable" port, but not actually tested on the actual hardware
